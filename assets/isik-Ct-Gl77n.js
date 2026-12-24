@@ -1,4 +1,4 @@
-import{O as e,l as t,m as n,s as r,w as i}from"./index-DC49cu7P.js";var a=e.shadowmap_pars_fragment;a=a.replace(`#ifdef USE_SHADOWMAP`,`#ifdef USE_SHADOWMAP
+import{A as e,E as t,d as n,g as r,l as i}from"./index-B-f1zMPH.js";var a=e.shadowmap_pars_fragment;a=a.replace(`#ifdef USE_SHADOWMAP`,`#ifdef USE_SHADOWMAP
   #ifndef GOLGE_ORNEK
     #define GOLGE_ORNEK 20
   #endif
@@ -17,4 +17,4 @@ import{O as e,l as t,m as n,s as r,w as i}from"./index-DC49cu7P.js";var a=e.shad
   }`),a=a.replace(`#if defined( SHADOWMAP_TYPE_PCF )`,`#if 1
     shadow = yumusakGolge(shadowMap, shadowCoord.xyz, gDx, gDy);
   #elif defined( SHADOWMAP_TYPE_PCF )`),a=a.replace(`shadowCoord.xyz /= shadowCoord.w;`,`shadowCoord.xyz /= shadowCoord.w;
- vec3 gDx = dFdx(shadowCoord.xyz), gDy = dFdy(shadowCoord.xyz);`),e.shadowmap_pars_fragment=a;function o(e){let a=new t(`#fff4e2`,2.85);a.position.set(-12,22,25),a.target.position.set(0,2.5,4.5),a.castShadow=!0;let o=a.shadow;o.mapSize.set(2048,2048),o.bias=-.0012,o.normalBias=0,Object.assign(o.camera,{left:-17,right:17,top:15,bottom:-15,near:8,far:62});let s=new n(`#dfe6ff`,`#ffd9c2`,1.55);e.add(a,a.target,s);let c=[0,1,2].map(()=>{let t=new i(`#ffb25a`,0,9,1.6);return e.add(t),t}),l=[new r(`#fff4e2`),new r(`#8ea2ff`)],u=[new r(`#dfe6ff`),new r(`#5a62c8`)],d=[new r(`#ffd9c2`),new r(`#5b3a78`)];return{gunes:a,gok:s,lamba:c,gece(e){a.color.copy(l[0]).lerp(l[1],e),a.intensity=2.85-2.05*e,s.color.copy(u[0]).lerp(u[1],e),s.groundColor.copy(d[0]).lerp(d[1],e),s.intensity=1.55-.8*e}}}export{o as isiklar};
+ vec3 gDx = dFdx(shadowCoord.xyz), gDy = dFdy(shadowCoord.xyz);`),e.shadowmap_pars_fragment=a;function o(e){let a=new n(`#fff4e2`,2.85);a.position.set(-12,22,25),a.target.position.set(0,2.5,4.5),a.castShadow=!0;let o=a.shadow;o.mapSize.set(2048,2048),o.bias=-.0012,o.normalBias=0,Object.assign(o.camera,{left:-17,right:17,top:15,bottom:-15,near:8,far:62});let s=new r(`#dfe6ff`,`#ffd9c2`,1.55);e.add(a,a.target,s);let c=[0,1,2].map(()=>{let n=new t(`#ffb25a`,0,9,1.6);return e.add(n),n}),l=[new i(`#fff4e2`),new i(`#8ea2ff`)],u=[new i(`#dfe6ff`),new i(`#5a62c8`)],d=[new i(`#ffd9c2`),new i(`#5b3a78`)];return{gunes:a,gok:s,lamba:c,gece(e){a.color.copy(l[0]).lerp(l[1],e),a.intensity=2.85-2.05*e,s.color.copy(u[0]).lerp(u[1],e),s.groundColor.copy(d[0]).lerp(d[1],e),s.intensity=1.55-.8*e}}}export{o as isiklar};
